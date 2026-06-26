@@ -1,0 +1,301 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-size: 16px;
+  font-family: arial, helveltica, sans-serif;
+  line-height: 1.4em;
+}
+
+.contenedor {
+  width: 980px;
+  margin: 0 auto;
+}
+
+.encabezado {
+  background: #fdfbf7; /* Cambiado a Crema */
+  overflow: hidden;
+}
+.logo {
+  float: left;
+  position: relative;
+  top: 15px;
+}
+.encabezado nav {
+  float: right;
+}
+.encabezado nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.encabezado nav ul li {
+  display: inline-block;
+  margin-right: -4px;
+}
+.encabezado nav ul li a {
+  display: block;
+  color: #2ecc71; /* Cambiado a Verde Menta */
+  padding: 28px;
+  border-left: 1px solid #fdfbf7; /* Cambiado a Crema */
+  text-decoration: none;
+}
+/*cambio de color*/
+.encabezado nav ul li a:hover {
+  background: #e74c3c; /* Cambiado a Coral para el hover */
+  color: #fff;
+}
+/*------------------------------------
+PRESENTACION
+-------------------------------------*/
+.presentacion {
+  background: radial-gradient(
+    280px at 25% 10%,
+    #a3d4ff,
+    #fdfbf7
+  ); /* Cambiado fondo a Crema */
+  overflow: hidden;
+  border-bottom: 3px solid #2ecc71; /* Cambiado a Verde Menta */
+}
+.introduccion-presentacion {
+  float: left;
+}
+.introduccion-presentacion h1 {
+  color: #2ecc71; /* Cambiado a Verde Menta para que se lea sobre fondo claro */
+  font-size: 2.625em;
+  text-shadow: 1px 1px 0px #fff; /* Sombra blanca para resaltar */
+  text-align: center;
+  margin-top: 70px;
+  margin-bottom: 40px;
+  margin-left: 20px;
+  line-height: 0.7em;
+}
+.introduccion-presentacion h1 span {
+  color: #e74c3c; /* Cambiado a Coral */
+  font-size: 0.38em;
+}
+/*------------aprender------------mas*/
+a.aprender-mas {
+  font-size: 2.1875em;
+  border: 1px solid #0d5c25;
+  padding: 30px 50px;
+  display: block;
+  text-align: center;
+  margin: 10px 40px;
+  color: #e74c3c; /* Cambiado a Coral */
+  text-decoration: none;
+  text-shadow: 1px 1px 0 #fff;
+  border-radius: 10px;
+  background: linear-gradient(
+    to top,
+    #fdfbf7,
+    #ffffff
+  ); /* Degradado totalmente claro */
+  box-shadow: 0 8px 0 0 #2ecc71, 0 0 25px 5px #2ecc71; /* Sombras en Verde Menta */
+}
+a.aprender-mas:hover {
+  box-shadow: 0 0 25px 5px #e74c3c; /* Hover en Coral */
+}
+.presentacion img {
+  float: right;
+  position: relative;
+  top: 30px;
+}
+/*****************************************************************
+/*------------Acceso-rapido------------*/
+.acceso-rapido {
+  background: #fdfbf7; /* Cambiado a Crema */
+  overflow: hidden;
+  border-bottom: 3px solid #2ecc71; /* Cambiado a Verde Menta */
+}
+.acceso-rapido h2 {
+  color: #2ecc71; /* Cambiado a Verde Menta */
+  font-size: 1.87em;
+  text-shadow: 1px 1px 0 #fff;
+  text-align: center;
+  border-bottom: 3px solid #2ecc71; /* Cambiado a Verde Menta */
+  padding-bottom: 16px;
+}
+.acceso-rapido figure {
+  display: inline-block;
+  text-align: center;
+  width: 25%;
+  margin: 0 -4px 0 0;
+  padding: 0px;
+}
+.acceso-rapido h3 {
+  font-size: 1.1875em;
+  margin-top: 9px;
+  margin-bottom: 20px;
+}
+.acceso-rapido h3 a {
+  color: #e74c3c; /* Cambiado a Coral */
+  text-shadow: 1px 1px 0 #fff;
+  font-weight: normal;
+}
+.acceso-rapido h3 a:hover {
+  text-decoration: none;
+}
+/*---------bloque contenido----------*/
+.bloque-contenido {
+  overflow: hidden;
+  margin-top: 25px;
+}
+.bloque-contenido .contenedor {
+  display: table;
+}
+.articulos {
+  background: #ffffff; /* Cambiado a Blanco puro */
+  width: 65%;
+  display: table-cell;
+  padding-right: 30px;
+}
+.articulos article {
+  margin-bottom: 10px;
+}
+.articulos h2 {
+  color: #2ecc71; /* Cambiado a Verde Menta */
+  font-size: 1.625em;
+  border-bottom: 3px solid #2ecc71; /* Cambiado a Verde Menta */
+  padding-bottom: 25px;
+}
+.articulos img {
+  float: left;
+  margin-right: 10px;
+  position: relative;
+  top: 5px;
+}
+.articulos article h1 {
+  font-size: 1.25em;
+  margin: 8px 0 8px 0;
+}
+.articulos article h1 a {
+  color: #2ecc71; /* Cambiado a Verde Menta */
+  text-decoration: none;
+}
+.articulos article h1 a:hover {
+  text-decoration: underline;
+  color: #e74c3c; /* Cambiado a Coral */
+}
+.articulos article p {
+  margin: 0;
+  text-align: justify;
+  font-size: 0.875em;
+  color: #333; /* Texto oscuro suave para lectura, no es negro puro */
+}
+.complementario {
+  background: #fdfbf7; /* Cambiado a Crema */
+  width: 35%;
+  display: table-cell;
+  padding: 0 20px 20px;
+}
+.complementario h2 {
+  font-size: 1.625em;
+  color: #2ecc71; /* Cambiado a Verde Menta */
+  font-weight: normal;
+  text-align: center;
+}
+.complementario ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.complementario ul li {
+  background: url("imagen/icon.png") no-repeat left center;
+  padding-left: 24px;
+  margin-bottom: 8px;
+}
+.complementario ul li a {
+  color: #e74c3c; /* Cambiado a Coral */
+  text-decoration: none;
+}
+.complementario ul li a:hover {
+  color: #2ecc71; /* Cambiado a Verde Menta */
+  text-decoration: underline;
+}
+/***********************************************************************/
+/************** suscripcion */
+.suscripcion {
+  overflow: hidden;
+  background: #fdfbf7; /* Cambiado a Crema */
+  margin-top: 20px;
+}
+.suscripcion h2 {
+  float: left;
+  font-size: 1.625em;
+  color: #2ecc71; /* Cambiado a Verde Menta */
+  font-weight: normal;
+}
+.suscripcion form {
+  float: right;
+  position: relative;
+  top: 20px;
+}
+.suscripcion form input {
+  border: 1px solid #2ecc71; /* Cambiado a Verde Menta */
+  padding: 10px;
+}
+.suscripcion form input[type="submit"] {
+  border: 1px solid #2ecc71; /* Cambiado a Verde Menta */
+  padding: 10px;
+  background: #2ecc71; /* Cambiado a Verde Menta */
+  color: #fff; /* Texto blanco */
+  text-shadow: 1px 1px 0 #e74c3c;
+  box-shadow: 0 -1px 0px 0 #fff inset;
+}
+.suscripcion form input[type="submit"]:hover {
+  background: #e74c3c; /* Cambiado a Coral */
+}
+/***********pie de pagina**************/
+.piedepagina {
+  background: #fdfbf7; /* Cambiado a Crema */
+  padding: 20px 0;
+}
+.piedepagina .contenedor {
+  display: table;
+}
+.piedepagina small {
+  display: table-cell;
+  background: #fdfbf7; /* Cambiado a Crema */
+  color: #e74c3c; /* Cambiado a Coral */
+}
+.piedepagina nav {
+  display: table-cell;
+  background: #fdfbf7; /* Cambiado a Crema */
+  text-align: right;
+}
+.piedepagina nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.piedepagina nav ul li {
+  display: inline-block;
+  padding-left: 10px;
+}
+.piedepagina nav ul li a {
+  color: #2ecc71; /* Cambiado a Verde Menta */
+  text-decoration: none;
+}
+.piedepagina nav ul li a:hover {
+  color: #e74c3c; /* Cambiado a Coral */
+  text-decoration: underline;
+}
+/*************Redes sociales***************/
+.social {
+  position: fixed;
+  top: 30%;
+  right: 0;
+}
+.social a {
+  display: block;
+  margin-bottom: 4px;
+  opacity: 0.8;
+}
+.social a:hover {
+  opacity: 1;
+}
+.social img {
+  border-radius: 50%;
+  display: block;
+}
